@@ -1,11 +1,51 @@
-<!DOCTYPE html>
-<html lang="en">
+<!-- HTML: interface de connexion -->
+<!doctype html>
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Interface de connexion</title>
+<link rel="stylesheet" href="index.css" />
 </head>
 <body>
-    <h1>hello</h1>
-</body>
+<main class="container" role="main">
+<section class="hero card" aria-labelledby="title">
+<div>
+<h1 id="title">Bienvenue — Connecte-toi</h1>
+<p>Accède à ton tableau de bord en toute sécurité. Utilise ton e-mail ou ton nom d'utilisateur pour te connecter.</p>
+</div>
+<div style="display:flex;gap:12px;align-items:center;margin-top:6px;">
+<div style="flex:1;min-width:0">
+<p class="small">Nouveau ici ?</p>
+<a href="#" class="btn secondary" style="text-decoration:none;display:inline-block;margin-top:8px">Créer un compte</a>
+</div>
+<div style="text-align:right;min-width:120px">
+<p class="small">Besoin d'aide ?</p>
+<a href="#" class="small" style="color:var(--muted);text-decoration:none;display:inline-block;margin-top:8px">Contact support</a>
+</div>
+</div>
+</section>
+
+
+<aside class="card">
+<form id="loginForm" novalidate>
+<div>
+<label for="user">E-mail ou nom d'utilisateur</label>
+<div class="input">
+<input id="user" name="user" type="text" placeholder="ex: rayan@example.com" required aria-required="true" />
+</div>
+</div>
+
+
+<div>
+<label for="password">Mot de passe</label>
+<div class="input">
+<input id="password" name="password" type="password" placeholder="••••••••" required aria-required="true" minlength="6" />
+<button type="button" class="password-toggle" id="togglePwd" aria-label="Afficher le mot de passe">Afficher</button>
+</div>
+</div>
+
+
+<div class="row">
+<label class="checkbox"><input type="checkbox" id="remember" name="remember"> Se souvenir de moi</label>
 </html>
